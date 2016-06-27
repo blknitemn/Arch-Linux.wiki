@@ -1,9 +1,9 @@
 Taken from "http://gloriouseggroll.tv/arch-linux-efi-install-guide/" all credit for the tutorial needs to be directed to gloriouseggroll.
 
 ——————————-
-TABLE OF CONTENTS:
+.TABLE OF CONTENTS:
 
-PART 1: Preparation and Disk Partitioning
+.PART 1: Preparation and Disk Partitioning
 
 Preparation
 -Items necessary
